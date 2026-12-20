@@ -1,0 +1,25 @@
+{
+  "name": "Party Pop!",
+  "short_name": "Party Pop!",
+  "description": "Single-phone bilingual pass-and-play team party game: Describe, Hum, and Charades.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FF5864",
+  "theme_color": "#FF9233",
+  "icons": [
+    {
+      "src": "./party-pop-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./party-pop-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
